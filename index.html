@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Float and Clear Example</title>
+  <style>
+    img#flowerRight {
+      float: right;
+      margin: 5px;
+    }
+    img#flowerLeft {
+      float: left;
+      margin: 5px;
+    }
+    .clear {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+  <h2>Float Right</h2>
+
+  <p>
+    <img id="flowerRight" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=200&h=200&fit=crop" 
+         alt="flower" style="width:100px; height:100px;">
+    This is a dummy content used to understand the float property.  
+    The image is floated to the right, and the text flows around it.
+  </p>
+
+  <h2>Float Left</h2>
+
+  <p>
+    <img id="flowerLeft" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=200&h=200&fit=crop" 
+         alt="flower" style="width:100px; height:100px;">
+    This is another dummy content used to understand the float property.  
+    The image is floated to the left, and the text flows around it.
+  </p>
+
+  <!-- Clearing both floats -->
+  <div class="clear"></div>
+
+  <h2>After Clear</h2>
+  <p>
+    This text starts below the floated images because of <code>clear: both;</code>.  
+    Without clearing, it would wrap around the floated elements.
+  </p>
+</body>
+</html>
